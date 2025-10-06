@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: right;
+    justify-content: center;
+    min-height: 100vh;
+    background: white;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+    background: white;
+    padding: 35px;
+    border-radius: 5px;
+    position: relative;
+    border-style: groove;
+    border-color: lightgrey;
+}
+
+.title {
+    font-size: 22px;
+    color: orangered;
+    font-weight: 500;
+    position: relative;
+    text-align: center;
+    margin-bottom: 10px;
+}
+ 
+.message {
+    font-size: 15px;
+    text-align: center;
+}
+
+.form.group {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    flex-direction: row;
+    padding: 0%;
+    border: none;
+
+}
+
+.form label {
+    position: relative;
+}
+
+.form label input {
+    width: 100%;
+    padding: 10px 10px 20px 10px;
+    border-radius: 5px;
+    outline: none;
+    height: 35px;
+    margin-bottom: 15px;
+}
+
+.form label input + span {
+    position: absolute;
+    left: 10px;
+    top: 27px;
+    color: lightslategray;
+    font-size: 0.9em;
+    cursor: text;
+    transition: 0.3s ease;
+}
+
+.form label input:placeholder-shown + span {
+    top: 15px;
+    font-size: 0.9em;
+}
+
+.form label input:focus + span,
+.form label input:valid + span {
+    top: 40px;
+    font-size: 0.5em;
+    font-weight: 600;
+}
+
+.form label input:valid + span {
+    color: rgb(255, 145, 0);
+}
+
+.sign {
+    border: none;
+    outline: none;
+    background: orangered;
+    padding: 15px;
+    border-radius: 3px;
+    color: white;
+    font-size: 14px;
+    transform: 0.3s ease;
+    cursor: pointer;
+}
+
+.sign:hover {
+    background: rgb(255, 102, 0);
+    transition: 0.3s;
+}
+
+.read {
+    background-color: blanchedalmond;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.form div h5 {
+    display: inline-block;
+}
